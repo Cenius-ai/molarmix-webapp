@@ -1,0 +1,3 @@
+# MolarMix itself is standard library only - nothing here is needed to run the tool.
+# This pin exists for the test suite and the install script's self-check.
+pytest==9.1.1
